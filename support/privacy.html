@@ -1,6 +1,6 @@
 # PitchEval Privacy Policy
 
-**Effective Date: September 14, 2026**
+**Effective Date: December 10, 2026**
 
 PitchEval ("PitchEval," "we," "us," or "our") is a soccer referee evaluation and match-logging application designed for referee coaches and evaluators.
 
@@ -31,6 +31,8 @@ Photos, voice recordings, and video attachments are stored locally on the device
 
 PitchEval also stores an Anthropic API key locally when you choose to provide one for the optional AI features. The key is used to make requests directly from the app to Anthropic.
 
+PitchEval also stores on the device whether you have agreed to send match data to Anthropic, as described in Section 4.
+
 ## 3. iCloud Synchronization
 
 The native iPhone/iPad version can use Apple's iCloud Key-Value Store to synchronize certain match and evaluation metadata between the user's own devices when iCloud is available.
@@ -43,25 +45,25 @@ Your use of iCloud is also subject to Apple's applicable terms and privacy pract
 
 ## 4. Optional AI-Assisted Coaching and Translation
 
-PitchEval includes optional AI-assisted coaching feedback and translation features.
+PitchEval includes optional AI-assisted features: written coaching feedback, coaching tips, coaching insights, and translation of feedback. These features are written by Claude, a model made by Anthropic, PBC.
 
-When you explicitly request AI feedback or translation, the application sends the information necessary to perform that request directly to Anthropic's API. Depending on the feature and the information in the evaluation, this may include:
+Before any of these features sends match data, PitchEval shows a disclosure screen titled "Send match data to Anthropic?" and sends nothing unless you choose "Allow and continue." If you choose "Not now," nothing is sent, and the screen appears again the next time you use an AI feature. You can withdraw your agreement at any time in Settings, using "Stop sending match data to Anthropic." Your choice is stored on the device.
 
-- Referee and assistant referee names
-- Match information
-- Performance ratings
-- Match events and incident descriptions
-- Evaluation notes and observations
-- Critical incident information
-- Other evaluation content needed to generate or translate the requested feedback
+Once you agree, the application sends the information needed for the request directly to Anthropic's API. This includes:
 
-PitchEval does not claim that this information is anonymous. Users should avoid entering information into the AI feature that they are not authorized to disclose to an external AI service.
+- The name and grade of each referee and assistant referee, and what each was evaluated for
+- Your ratings, notes, and comments on each official
+- The critical incidents and errors you logged
+- The match log: times and events, which may name players
+- Team names, competition, date, venue, weather, and the score
 
-The AI feature is optional and is not required to record or review matches.
+PitchEval does not claim that this information is anonymous. Only enter information you are authorized to disclose to an external AI service.
 
-PitchEval uses an API key supplied by the user for these requests. The API key is stored locally by the application and is transmitted to Anthropic as part of the direct API request. PitchEval does not operate an intermediary AI server.
+The AI features are optional and are not required to record or review matches.
 
-Anthropic's handling of information is governed by Anthropic's applicable terms and privacy practices.
+PitchEval uses an API key that you supply for these requests. The API key is stored locally by the application and is sent to Anthropic as part of each direct API request. PitchEval does not operate an intermediary AI server, and it does not receive your match data.
+
+Anthropic's handling of information is governed by Anthropic's privacy policy at https://www.anthropic.com/legal/privacy.
 
 ## 5. Weather and Approximate Location
 
@@ -111,7 +113,7 @@ PitchEval does not use App Tracking Transparency to track users across other com
 
 PitchEval may communicate with the following third-party services:
 
-1. **Anthropic** — when you explicitly request AI-assisted coaching feedback or translation.
+1. **Anthropic** — when you agree to send match data and then use AI-assisted coaching feedback, coaching tips, coaching insights, or translation.
 2. **ipwho.is** — when automatic weather lookup is used, to obtain approximate location from the device's public IP address.
 3. **Open-Meteo** — when automatic weather lookup is used, to obtain weather information for the approximate coordinates.
 4. **Apple iCloud** — for optional synchronization of certain match and evaluation metadata in the native iPhone/iPad application.
